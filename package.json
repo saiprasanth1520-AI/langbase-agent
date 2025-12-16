@@ -1,0 +1,13 @@
+{
+  "name": "langbase-agent-test",
+  "version": "1.0.0",
+  "description": "Test Langbase AI Agent",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "node-fetch": "^3.3.2"
+  }
+}
